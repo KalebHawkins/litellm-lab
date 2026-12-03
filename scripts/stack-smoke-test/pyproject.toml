@@ -1,0 +1,20 @@
+[project]
+name = "stack-smoke-test"
+version = "0.1.0"
+description = "A simple vllm chat testing script."
+readme = "README.md"
+authors = [
+    { name = "KalebHawkins", email = "KalebHawkins@outlook.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=3.62.2",
+    "qdrant-client>=1.20.0",
+]
+
+[project.scripts]
+stack-smoke-test = "stack_smoke_test.main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
