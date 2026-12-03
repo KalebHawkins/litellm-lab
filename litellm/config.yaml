@@ -1,0 +1,11 @@
+model_list:
+  - model_name: chat-default
+    litellm_params:
+      model: hosted_vllm/chat-default
+      api_base: http://vllm:8000/v1
+      api_key: sk-123456
+  - model_name: embedding-default
+    litellm_params:
+      model: openai/embedding-default
+      api_base: http://tei:80/v1
+      api_key: sk-123456
